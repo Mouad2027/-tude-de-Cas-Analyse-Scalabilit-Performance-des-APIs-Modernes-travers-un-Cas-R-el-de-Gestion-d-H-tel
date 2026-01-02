@@ -1,0 +1,173 @@
+# Créé par Goaichi Mouad
+# GitHub: https://github.com/Mouad2027
+
+# ========================================
+# Fichiers de Build Maven
+# ========================================
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# ========================================
+# Fichiers IDE
+# ========================================
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Eclipse
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# ========================================
+# Fichiers de Système d'Exploitation
+# ========================================
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ========================================
+# Fichiers Java
+# ========================================
+*.class
+*.log
+*.ctxt
+.mtj.tmp/
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+replay_pid*
+
+# ========================================
+# Spring Boot
+# ========================================
+spring-shell.log
+.spring-boot-devtools.properties
+
+# ========================================
+# Base de données
+# ========================================
+*.db
+*.sqlite
+*.sqlite3
+
+# ========================================
+# Logs
+# ========================================
+logs/
+*.log
+log/
+
+# ========================================
+# Docker
+# ========================================
+docker-compose.override.yml
+
+# ========================================
+# Fichiers temporaires
+# ========================================
+temp.txt
+*.tmp
+*.bak
+*.swp
+*.swo
+*~.nib
+*.orig
+
+# ========================================
+# Fichiers de sécurité
+# ========================================
+*.pem
+*.key
+*.cert
+.env
+.env.local
+.env.*.local
+
+# ========================================
+# Protobuf générés
+# ========================================
+**/generated-sources/
+**/protoc-dependencies/
+**/protoc-plugins/
+
+# ========================================
+# Rapports de tests
+# ========================================
+*.exec
+*.ser
+test-output/
+coverage/
+.nyc_output/
+
+# ========================================
+# Node modules (si front-end présent)
+# ========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ========================================
+# Package Files
+# ========================================
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
